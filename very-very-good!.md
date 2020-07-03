@@ -1,1 +1,2 @@
+请输入任何代码（如果您无法访问文件，请发送电子邮件至：kfstary@outlook.com）。
 Please put any code hear (if you can't access file please send email to:kfstary@outlook.com).
