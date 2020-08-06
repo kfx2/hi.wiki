@@ -18,4 +18,4 @@ Please put any code hear (if you can't access file please send email to:kfstary@
 
 
 
-[support lang](https://github.com/kfx2/hi/wiki)
+[support lang](https://github.com/kfx2/hi/wiki/support-lang)
