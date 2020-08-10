@@ -1,7 +1,7 @@
-请输入任何代码（如果您无法访问文件，请发送电子邮件至：kfstary@outlook.com）。
+请输入任何代码（如果您无法访问文件，请发送电子邮件至：[kfstary@outlook.com](mailto:kfstary@outlook.com?subject=hi%20admin)）。
 
 
-Please put any code hear (if you can't access file please send email to:kfstary@outlook.com).
+Please put any code hear (if you can't access file please send email to:[kfstary@outlook.com](mailto:kfstary@outlook.com?subject=hi%20admin)).
 
 
 
